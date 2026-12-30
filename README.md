@@ -2,7 +2,6 @@
 
 OpenCV-based project covering three classical image/video processing topics. Every step ships with built-in `check()` self-tests, and the notebook is committed **already executed** so you can see all outputs without running anything.
 
-*Course project — Hamedan University of Technology, Fall 1405 (2026–27).*
 
 ## Part 1 — Color analysis & separation (`Peppers.png`)
 
